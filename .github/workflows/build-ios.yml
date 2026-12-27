@@ -17,7 +17,7 @@ jobs:
 
       - name: Generate textures
         run: |
-          python3 -m pip install --quiet pillow
+          python3 -m pip install --quiet --break-system-packages pillow
           python3 tools/gen_textures.py
 
       - name: Download Godot editor (macOS arm64)
