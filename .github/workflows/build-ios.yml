@@ -35,14 +35,14 @@ jobs:
 
       - name: Import project
         run: |
-          GODOT=$(find . -maxdepth 3 -name "Godot" -type f | head -1)
+          GODOT=$(find . -maxdepth 5 -name "Godot" -type f | head -1)
           echo "Godot binary: $GODOT"
           chmod +x "$GODOT"
           "$GODOT" --headless --import --path . || true
 
       - name: Export Xcode project
         run: |
-          GODOT=$(find . -maxdepth 3 -name "Godot" -type f | head -1)
+          GODOT=$(find . -maxdepth 5 -name "Godot" -type f | head -1)
           mkdir -p build/ios
           "$GODOT" --headless --path . --export-release "iOS" "build/ios/FractureSimulator.xcodeproj"
           ls -la build/ios
