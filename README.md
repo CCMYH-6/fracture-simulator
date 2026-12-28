@@ -84,3 +84,5 @@ python3 tools/gen_textures.py   # 需要 Pillow
 > iOS 打包：GitHub Actions macOS runner 生成未签名 IPA，免费 Apple ID 签名安装（7 天续签）。
 
 <!-- ci trigger 2026-12-27 -->
+
+<!-- ci retry 2 -->
