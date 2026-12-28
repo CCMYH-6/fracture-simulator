@@ -86,3 +86,5 @@ python3 tools/gen_textures.py   # 需要 Pillow
 <!-- ci trigger 2026-12-27 -->
 
 <!-- ci retry 2 -->
+
+<!-- ci retry evening -->
